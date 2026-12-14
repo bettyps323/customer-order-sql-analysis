@@ -32,3 +32,8 @@
 ## 5. Conclusion
 
 SQL provides a practical way to explore customer records, combine related tables and extract useful business information.
+## 4. Customers Without Orders
+
+- A total of 17 customers have not placed any orders.
+- LEFT JOIN and IS NULL were used to identify these customers.
+- This analysis helps identify inactive customers.
