@@ -46,4 +46,11 @@ INNER JOIN Orders
 ON Customers.CustomerID = Orders.CustomerID
 GROUP BY Customers.CustomerName
 ORDER BY TotalOrders DESC;
+-- 9. Find customers with no orders
+
+SELECT Customers.CustomerName
+FROM Customers
+LEFT JOIN Orders
+ON Customers.CustomerID = Orders.CustomerID
+WHERE Orders.OrderID IS NULL;
 
