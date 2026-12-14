@@ -1,0 +1,34 @@
+# Customer and Order Analysis – Findings
+
+## 1. Customer Distribution
+
+| Country | Total Customers |
+|---|---:|
+| USA | 13 |
+| Germany | 11 |
+| France | 11 |
+
+## 2. Order Analysis
+
+- USA recorded 29 orders in the country-level analysis.
+- Ernst Handel recorded 10 orders.
+
+## 3. Key Observations
+
+- USA had the highest customer count among the countries identified.
+- Germany and France had equal customer counts.
+- The analysis demonstrates how SQL can reveal customer distribution and ordering patterns.
+
+## 4. SQL Techniques Used
+
+- SELECT
+- WHERE
+- COUNT
+- GROUP BY
+- ORDER BY
+- HAVING
+- INNER JOIN
+
+## 5. Conclusion
+
+SQL provides a practical way to explore customer records, combine related tables and extract useful business information.
