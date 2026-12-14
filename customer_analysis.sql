@@ -73,4 +73,13 @@ ON Customers.CustomerID = Orders.CustomerID
 GROUP BY Customers.CustomerName
 HAVING COUNT(Orders.OrderID) > 5
 ORDER BY TotalOrders DESC;
+-- 12. Find customers with exactly 1 order
+
+SELECT Customers.CustomerName,
+       COUNT(Orders.OrderID) AS TotalOrders
+FROM Customers
+INNER JOIN Orders
+ON Customers.CustomerID = Orders.CustomerID
+GROUP BY Customers.CustomerName
+HAVING COUNT(Orders.OrderID) = 1;
 
