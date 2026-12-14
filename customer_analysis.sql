@@ -53,4 +53,14 @@ FROM Customers
 LEFT JOIN Orders
 ON Customers.CustomerID = Orders.CustomerID
 WHERE Orders.OrderID IS NULL;
+-- 10. Find the top 5 customers by number of orders
+
+SELECT Customers.CustomerName,
+       COUNT(Orders.OrderID) AS TotalOrders
+FROM Customers
+INNER JOIN Orders
+ON Customers.CustomerID = Orders.CustomerID
+GROUP BY Customers.CustomerName
+ORDER BY TotalOrders DESC
+LIMIT 5;
 
