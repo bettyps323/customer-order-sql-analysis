@@ -39,3 +39,9 @@ SQL provides a practical way to explore customer records, combine related tables
 - A total of 17 customers have not placed any orders.
 - LEFT JOIN and IS NULL were used to identify these customers.
 - This analysis helps identify inactive customers.
+## 7. Top 5 Customers by Orders
+
+- Ernst Handel recorded the highest number of orders (10).
+- Wartian Herkku, Rattlesnake Canyon Grocery and QUICK-Stop each recorded 7 orders.
+- Split Rail Beer & Ale recorded 6 orders.
+- Ernst Handel was the most active customer.
