@@ -63,4 +63,14 @@ ON Customers.CustomerID = Orders.CustomerID
 GROUP BY Customers.CustomerName
 ORDER BY TotalOrders DESC
 LIMIT 5;
+-- 11. Find customers with more than 5 orders
+
+SELECT Customers.CustomerName,
+       COUNT(Orders.OrderID) AS TotalOrders
+FROM Customers
+INNER JOIN Orders
+ON Customers.CustomerID = Orders.CustomerID
+GROUP BY Customers.CustomerName
+HAVING COUNT(Orders.OrderID) > 5
+ORDER BY TotalOrders DESC;
 
